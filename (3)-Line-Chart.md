@@ -1,7 +1,7 @@
 # Line Chart
 Line Chart is represented by [LineChartView][3] class and extends [ChartView][1]. Before you go through it I would recommend you to take a look at the [Chart][6] section where the generic chart implementation is described. 
 
-Place your chart in the XML layout:
+Implement this chart by defining it in your XML layout:
 
 ```xml
 	<com.db.chart.view.LineChartView
