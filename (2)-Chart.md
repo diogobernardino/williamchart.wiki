@@ -1,74 +1,124 @@
-To create a new chart that requires axis extend the class ``ChartView`` and implement the necessary abstract methods. I believe the data you get from those methods should be enough to draw whatever you feel like.
+# Chart
+Every WilliamChart extends [`ChartView`][1] class which encapsulates common chart functionalities, as well as animation support. 
+The data model has been also abstracted in a way that each chart will have his own extension of a generic data object, [`ChartSet`][6]. This object will keep a set of [`ChartEntry`][8] elements. Once again `ChartEntry` class is extended by each chart entry representation (e.g. [`Point`][9]).
 
-```xml
+To add dataset to be displayed by your chart.
 
-    <com.db.chart.view.ChartView
-        xmlns:chart="http://schemas.android.com/apk/res-auto"
-        android:layout_width="match_parent"
-        android:layout_height="dp"
-        ...
-        chart:chart_shadowDx="dp"
-        chart:chart_shadowDy="dp"
-        chart:chart_shadowRadius="dp"
-        chart:chart_shadowColor="color"
-        chart:chart_fontSize="dp"
-        chart:chart_typeface="typeface"
-        chart:chart_axisBorderSpacing="dp"
-        chart:chart_axisThickness="dp"
-        chart:chart_axisTopSpacing="dp"
-        chart:chart_axisColor="color"
-        chart:chart_labelColor="color"
-    />
+* **Add dataset** - The type of the dataset depends on which chart you're implementing.
 
-```
+	``chartView.addData(set)``
+
+	``chartView.addData(ArrayList<set>)``
+
+Once you hava the data and its customization in place you can use `show()` to draw your data. The entrance and exit of data can be done in one single invalidation or animated through several invalidations. Animation stuff is discussed in [Animation][3] page.
+
+* **Show** - Show all datasets or only a specific one.
+
+	``chart.show(opt:index)``
+
+* **Dismiss** - Identically to ``show()``, the dismiss of data can be applied to all datasets or only to a specific one.
+
+	``chart.dismiss(opt:index)``
+
+* **Update** - Updating current datasets is also possible using the methods below. Separation of both methods was decided due to the possibility of updating more than one set in one shot.
+
+	``chart.updateValues(index, float[])``
+
+	``chart.notifyDataUpdate()``
+
+
+## Customization
+Customization described here applies to all charts extending [`ChartView`][1] class.
+
+* **Axis** - Decide whether you want to have axis or not.	
+	``chart.setAxisX(boolean)`` 
+	
+	``chart.setAxisY(boolean)``
+	
+	* **Thickness**
+		
+		``chart:chart_axisThickness="dp"``
+		
+	* **Spacing** - Spacing of both borders and spacing of the outside border. 
+	
+		``chart:chart_axisBorderSpacing="dp"`` ``chart.setBorderSpacing(dimen)``
+
+		``chart:chart_axisTopSpacing="dp"`` ``chart.setTopSpacing(dimen)``
+
+	* **Color**
+	
+		``chart:chart_axisColor="color"``
+		
+	* **Step** - Distance between labels.
+
+		``chart.setStep(integer)``
+	
+	* **Limits** - Define axis minimum and maximum values.
+		``chart.setAxisBorderValues(int, int, int)``
+
+
+* **Grid**
+
+	``chart.setGrid(GridType.FULL/HORIZONTAL/VERTICAL, paint)``
+
+* **Threshold line** - Draws an horizontal line along the whole chart.
+
+	``chart.setThresholdLine(float, paint)``
+
+* **Labels**
+	
+	``chart.setYLabels(LabelPosition.NONE/OUTSIDE/INSIDE)`` 
+	
+	``chart.setXLabels(LabelPosition.NONE/OUTSIDE/INSIDE)``
+
+	* **Size**
+		
+		``chart:chart_fontSize="dp"`` ``chart.setFontSize(integer)``
+		
+	* **Typeface**
+		
+		``chart:chart_typeface="typeface"`` ``chart.setTypeface(typeface)``
+
+	* **Color**
+	
+		``chart:chart_labelColor="color"`` ``chart.setLabelColor(color)``
+
+	* **Format**
+
+		``chart.setLabelsFormat(DecimalFormat)``
+
+* **Shadow** - Configure the shadow of your elements (e.g. bars, points, bubbles, lines, etc).
+
+	``chart:chart_shadowDx="dp"``
+
+	``chart:chart_shadowDy="dp"``
+
+	``chart:chart_shadowRadius="dp"``
+
+	``chart:chart_shadowColor="color"``
+
+
+## Touch Events
+Implement interface [`OnEntryClickListener`][10] to define callbacks when an entry gets clicked. 
+It gives you visibility over which dataset and entry was clicked, as well as information about the region associated to that entry. This information is useful in case you would like to display tooltips. 
 
 ```java
-    
-    // Customize labels
-    chart.setYLabels(NONE/OUTSIDE/INSIDE)
-    chart.setXLabels(NONE/OUTSIDE/INSIDE)
-    chart.setLabelColor(color)
-    chart.setLabelsMetric(string)
-    chart.setFontSize(integer)
-    chart.setTypeface(typeface)
-
-    // Define grid
-    chart.setGrid(gridtype, paint)
-    
-    // Show threshold line
-    chart.setThresholdLine(float, paint)
-	
-	// Y Axis border labels
-    chart.setAxisBorderValues(integer, integer, integer)
-    // Step value between Y labels
-    chart.setStep(integer)
-    
-    // Y Axis top spacing
-    chart.setTopSpacing(dimen)
-    
-    // X Axis side spacing
-    chart.setBorderSpacing(dimen)
-    
-    chart.setAxisX(boolean)
-    chart.setAxisY(boolean)
-    
-    // Show both chart and its data
-    chart.show(opt:index, opt:animation)
-    
-    // Dismiss data from chart
-    chart.dismiss(opt:animation)
-    chart.dismiss(index)
-    
-    // Update values of a given set
-    chart.updateValues(int, array)
-    // Notify chart about updated values
-    chart.notifyDataUpdate()
-
-    // Tooltip support
-    chart.showTooltip(view, opt:boolean)
-    chart.dismissTooltip(view)
-    
-    // Movement effect
-    chartView.animateSet(index)
-    
+    chart.setOnEntryClickListener(new OnEntryClickListener(){
+        @Override
+        public void onClick(int setIndex, int entryIndex, Rect entryRect) {
+            //Do things
+        }
+    });
 ```
+
+
+[1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
+[2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/AxisController.java
+[3]: https://github.com/diogobernardino/WilliamChart/wiki/%286%29-Animations
+[4]: https://github.com/diogobernardino/WilliamChart/wiki/%282%29-Data
+[5]: https://github.com/diogobernardino/WilliamChart/tree/master/library/src/com/db/chart/model
+[6]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
+[7]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/LineSet.java
+[8]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartEntry.java
+[9]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/Point.java
+[10]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/listener/OnEntryClickListener.java
