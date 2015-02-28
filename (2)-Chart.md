@@ -103,12 +103,12 @@ Implement interface [`OnEntryClickListener`][10] to define callbacks when an ent
 It gives you visibility over which dataset and entry was clicked, as well as information about the region associated to that entry. This information is useful in case you would like to display tooltips. 
 
 ```java
-    chart.setOnEntryClickListener(new OnEntryClickListener(){
-        @Override
-        public void onClick(int setIndex, int entryIndex, Rect entryRect) {
-            //Do things
-        }
-    });
+chart.setOnEntryClickListener(new OnEntryClickListener(){
+	@Override
+		public void onClick(int setIndex, int entryIndex, Rect entryRect) {
+			//Do things
+		}
+	});
 ```
 
 
