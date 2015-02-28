@@ -1,5 +1,5 @@
 # Chart
-Every WilliamChart extends [`ChartView`][1] class which encapsulates common chart functionalities, as well as animation support. 
+Every WilliamChart extends [`ChartView`][1] class which encapsulates common chart features, as well as animation support. 
 The data model has been also abstracted in a way that each chart will have his own extension of a generic data object, [`ChartSet`][6]. This object will keep a set of [`ChartEntry`][8] elements. Once again `ChartEntry` class is extended by each chart entry representation (e.g. [`Point`][9]).
 
 To add dataset to be displayed by your chart.
