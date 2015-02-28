@@ -1,41 +1,84 @@
+# Line Chart
+Line Chart is represented by [LineChartView][3] class and extends [ChartView][1]. Before you go through it I would recommend you to take a look at the [Chart][6] section where the generic chart implementation is described. 
+
+Place your chart in the XML layout:
+
 ```xml
-    <com.db.chart.view.LineChartView
-        ... 
-    />
+	<com.db.chart.view.LineChartView
+		xmlns:chart="http://schemas.android.com/apk/res-auto"
+		android:id="@+id/linechart"
+		android:layout_width="match_parent"
+		android:layout_height="100dp"/>
 ```
 
-```java
-    LineChartView chartView= new LineChartView()
+## Dataset
+[LineChartView][3] makes use of [LineSet][4], which extends [ChartSet][2], to manage the data to be displayed. LineSet keeps a list of objects of type [Point][5].
 
-    LineSet lineSet = new LineSet()
-    lineSet.addPoint(new Point(string, float)
-    lineSet.addPoint(string, float)
-    lineSet.addPoints(string[], float[])
-    
-    // Style dots
-    lineSet.setDots(boolean)
-    lineSet.setDotsColor(color)
-    lineSet.setDotsRadius(dimen)
-    lineSet.setDotsStrokeThickness(dimen)
-    lineSet.setDotsStrokeColor(color)
-    lineSet.setDotsDrawable(drawable)
-    
-    // Style line
-    lineSet.setLineThickness(dimen)
-    lineSet.setLineColor(color)
-    
-    // Style background fill
-    lineSet.setFill(boolean)
-    lineSet.setFillColor(color)
-    
-    // Style type
-    lineSet.setDashed(boolean)
-    lineSet.setSmooth(boolean)
-    
-    // Between which index should the line be displayed 
-    lineSet.beginAt(index)
-    lineSet.endAt(index)
+* **Add entries**
 
-    chartView.addData(lineSet)
+	``dataset.addPoint(new Point(string, float))``
+
+	``dataset.addPoint(string, float)``
+
+	``dataset.addPoints(string[], float[])``
+
+
+### Customization
+
+* **Dots**
+
+	``dataset.setDots(boolean)``
+
+	* **Color**
+
+		``dataset.setDotsColor(color)``
+	
+	* **Radius**
+	 
+		``dataset.setDotsRadius(dimen)``
+   
+   * **Stroke** 
+	
+		``dataset.setDotsStrokeThickness(dimen)``
     
-```
+		``dataset.setDotsStrokeColor(color)``
+
+	* **Drawable**
+
+		``dataset.setDotsDrawable(drawable)``
+
+* **Line**
+
+	* **Type**
+		
+		``dataset.setDashed(boolean)``
+
+		``dataset.setSmooth(boolean)``
+
+	* **Thickness**
+
+		``dataset.setLineThickness(dimen)``
+	
+	* **Color**
+
+		``dataset.setLineColor(color)``
+	
+	* **Begin/End**
+    
+		``dataset.beginAt(index)``
+
+		``dataset.endAt(index)``
+
+* **Fill**
+
+	``dataset.setFill(color)``
+
+	``dataset.setGradientFill(color[], float[])``
+
+
+[1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
+[2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
+[3]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/LineChartView.java
+[4]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/LineSet.java
+[5]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/Point.java
+[6]: https://github.com/diogobernardino/WilliamChart/wiki/%282%29-Chart
