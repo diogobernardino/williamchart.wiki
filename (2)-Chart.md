@@ -111,6 +111,17 @@ chart.setOnEntryClickListener(new OnEntryClickListener(){
 	});
 ```
 
+The usual `OnClickListener` is also provided.
+
+```java
+chart.setOnClickListener(new OnClickListener(){
+	@Override
+		public void onClick() {
+			//Do more things
+		}
+	});
+```
+
 
 [1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
 [2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/AxisController.java
