@@ -58,7 +58,7 @@ Customization described here refers to [LineChartView][3] specific configuration
 
 	* **Type**
 		
-		``dataset.setDashed(boolean)``
+		``dataset.setDashed(intervals)``
 
 		``dataset.setSmooth(boolean)``
 
