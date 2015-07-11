@@ -47,15 +47,15 @@ Create your Animation object:
 Implementing the interface ``BaseEasingMethod`` you can create your own easing function. I've implemented a few (credits to [Jesus Gollonet](http://jesusgollonet.com/)):
 
 * ``LinearEase``
-* ``BounceEaseOut``
-* ``ElasticEaseOut``
-* ``CircEaseOut``
-* ``CubicEaseOut``
-* ``ExpoEaseOut``
-* ``QuadEaseOut``
-* ``QuartEaseOut``
-* ``QuintEaseOut``
-* ``SineEaseOut``
+* ``BounceEase``
+* ``ElasticEase``
+* ``CircEase``
+* ``CubicEase``
+* ``ExpoEase``
+* ``QuadEase``
+* ``QuartEase``
+* ``QuintEase``
+* ``SineEase``
 
 I recommend [this](http://easings.net/) project in case you want to understand a bit more about easing.
 
