@@ -37,7 +37,7 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 	
 	* **Thickness**
 		
-		``chart:chart_axisThickness="dp"``
+		``chart:chart_axisThickness="dp"`` ``chart.setAxisThickness(dimen)``
 		
 	* **Spacing** - Spacing of both borders and spacing of the outside border. 
 	
