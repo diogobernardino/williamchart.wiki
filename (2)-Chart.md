@@ -47,7 +47,7 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 
 	* **Color**
 	
-		``chart:chart_axisColor="color"``
+		``chart:chart_axisColor="color"`` ``chart.setAxisColor(color)``
 		
 	* **Step** - Distance between labels.
 
