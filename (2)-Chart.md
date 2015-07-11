@@ -81,7 +81,7 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 
 	* **Color**
 	
-		``chart:chart_labelColor="color"`` ``chart.setLabelColor(color)``
+		``chart:chart_labelColor="color"`` ``chart.setLabelsColor(color)``
 
 	* **Format**
 
