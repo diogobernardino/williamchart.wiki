@@ -10,6 +10,13 @@ Implement this chart by defining it in your XML layout:
 		android:layout_width="match_parent"
 		android:layout_height="100dp"/>
 ```
+## Customization
+Customization described here refers to [LineChartView][3] specific configuration. Generic chart customization can be found in [Chart][7].
+
+* **Clickable Area**
+
+	``chart.setClickablePointRadius(radius)``
+
 
 ## Dataset
 [LineChartView][3] makes use of [LineSet][4], which extends [ChartSet][2], to manage the data to be displayed. LineSet keeps a list of objects of type [Point][5].
