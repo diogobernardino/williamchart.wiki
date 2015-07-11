@@ -1,5 +1,5 @@
 # Stacked Bar
-Bar Chart is represented by [StackBarChartView][3] class and extends [ChartView][1]. Before you go through it I would recommend you to take a look at the [Chart][7] section where the generic chart implementation is described.
+Bar Chart is represented by [StackBarChartView][3] class and extends [ChartView][1]. Before you go through it I would recommend you to take a look at the [Chart][7] section where the generic chart implementation is described. Everything which is stated in this page applies to HorizontalStackBarChartView as well, even when not explicitly mentioned.
 
 Implement this chart by defining it in your XML layout:
 
@@ -35,6 +35,7 @@ Since the StackBarChartView is also based on [BarSet][4], same as [BarChartView]
 [1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
 [2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
 [3]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/StackBarChartView.java
+[3]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/HorizontalStackBarChartView.java
 [4]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/BarSet.java
 [5]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/Bar
 [6]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/BarChartView.java
