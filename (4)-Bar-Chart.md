@@ -23,8 +23,6 @@ Customization described here refers to [BarChartView][3] and [HorizontalBarChart
 
 * **Bars background** (Not Fill)
 
-	``chart.setBarBackground(boolean)``
-
 	``chart.setBarBackgroundColor(color)``
 
 	``chart.setRoundCorners(dimen)``
@@ -49,6 +47,7 @@ Customization described here refers to [BarChartView][3] and [HorizontalBarChart
 	
 	``bar.setColor(color)``
 
+	``dataset.setGradientColor(colors, positions)``
 
 [1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
 [2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
