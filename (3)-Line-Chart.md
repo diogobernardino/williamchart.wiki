@@ -34,8 +34,6 @@ Customization described here refers to [LineChartView][3] specific configuration
 
 * **Dots**
 
-	``dataset.setDots(boolean)``
-
 	* **Color**
 
 		``dataset.setDotsColor(color)``
@@ -53,6 +51,8 @@ Customization described here refers to [LineChartView][3] specific configuration
 	* **Drawable**
 
 		``dataset.setDotsDrawable(drawable)``
+
+   * Note: the above methods will only affect points in the dataset at the time of method execution; points added afterwards will not have these same options set
 
 * **Line**
 
