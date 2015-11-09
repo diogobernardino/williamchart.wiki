@@ -6,7 +6,7 @@ Implement this chart by defining it in your XML layout:
 ```xml
 	<com.db.chart.view.BarChartView
 		xmlns:chart="http://schemas.android.com/apk/res-auto"
-		android:id="@+id/linechart"
+		android:id="@+id/barchart"
 		android:layout_width="match_parent"
 		android:layout_height="100dp"/>
 ```
