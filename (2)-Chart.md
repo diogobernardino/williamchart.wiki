@@ -10,7 +10,7 @@ To add dataset to be displayed by your chart.
 
 	``chartView.addData(ArrayList<set>)``
 
-Once you hava the data and its customization in place you can use `show()` to draw your data. The entrance and exit of data can be done in one single invalidation or animated through several invalidations. Animation stuff is discussed in [Animation][7] page.
+Once you hava the data and its customization in place you can use `show()` to draw your data. The entrance and exit of data can be done in one single invalidation or animated through several invalidations. Animation stuff is discussed in [Animation][3] page.
 
 * **Show** - Show all datasets or only a specific one.
 
@@ -125,7 +125,7 @@ chart.setOnClickListener(new OnClickListener(){
 
 [1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
 [2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/AxisController.java
-[3]: https://github.com/diogobernardino/WilliamChart/wiki/%286%29-Animations
+[3]: https://github.com/diogobernardino/WilliamChart/wiki/(7)-Animation
 [4]: https://github.com/diogobernardino/WilliamChart/wiki/%282%29-Data
 [5]: https://github.com/diogobernardino/WilliamChart/tree/master/library/src/com/db/chart/model
 [6]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
