@@ -63,11 +63,11 @@ Customization described here refers to [LineChartView][3] specific configuration
 
 	* **Thickness**
 
-		``dataset.setLineThickness(dimen)``
+		``dataset.setThickness(dimen)``
 	
 	* **Color**
 
-		``dataset.setLineColor(color)``
+		``dataset.setColor(color)``
 	
 	* **Begin/End**
     
