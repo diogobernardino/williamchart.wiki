@@ -26,6 +26,6 @@ If you are a user of the library not a developer then you have the other option 
 build.gradle (app)
 ``` groovy
 dependencies {
-    compile 'com.diogobernardino:williamchart:2.1'
+    compile 'com.diogobernardino:williamchart:2.2'
 }
 ```
