@@ -23,7 +23,7 @@ Customization described here refers to [LineChartView][3] specific configuration
 
 * **Add entries**
 
-       ` LineSet dataSet = new LineSet(String[] labels, Float[] values);`
+       ` LineSet dataset = new LineSet(String[] labels, Float[] values);`
 
 	``dataset.addPoint(new Point(string, float))``
 
