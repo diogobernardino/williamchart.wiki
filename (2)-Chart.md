@@ -61,9 +61,9 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 
 	``chart.setGrid(GridType.FULL/HORIZONTAL/VERTICAL, paint)``
 
-* **Threshold line** - Draws an horizontal line along the whole chart.
+* **Threshold line** - Draws two horizontal line along the whole chart. In order to produce a single line, the start and end value will be equal.
 
-	``chart.setThresholdLine(float, paint)``
+	``chart.setValueThreshold(float startValue, float endValue, Paint paint)``
 
 * **Labels**
 	
