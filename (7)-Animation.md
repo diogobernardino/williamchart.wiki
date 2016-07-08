@@ -18,7 +18,7 @@ Create your Animation object:
 
 ## Customization
 
-* **Duration** - You can also set the duration of the animation with the following method.
+* **Duration** - You can also set the duration (in [milliseconds](https://developer.android.com/reference/android/view/animation/Animation.html#setDuration(long))) of the animation with the following method.
 
 	``anim.setDuration(integer)``
 
