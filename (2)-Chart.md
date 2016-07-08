@@ -73,7 +73,7 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 
 	* **Size**
 		
-		``chart:chart_fontSize="dp"`` ``chart.setFontSize(integer)``
+		``chart:chart_fontSize="px"`` ``chart.setFontSize(integer)``
 		
 	* **Typeface**
 		
