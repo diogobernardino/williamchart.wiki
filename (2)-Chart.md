@@ -86,6 +86,9 @@ Customization described here applies to all charts extending [`ChartView`][1] cl
 	* **Format**
 
 		``chart.setLabelsFormat(DecimalFormat)``
+	* **Spacing** - Set spacing between Labels and Axis. Will be applied to both X and Y.
+
+		``chart.[setAxisLabelsSpacing](https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java#L1475)(float)``
 
 * **Shadow** - Configure the shadow of your elements (e.g. bars, points, bubbles, lines, etc).
 
