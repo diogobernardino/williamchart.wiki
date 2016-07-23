@@ -10,7 +10,7 @@ To add dataset to be displayed by your chart.
 
 	``chartView.addData(ArrayList<set>)``
 
-Once you hava the data and its customization in place you can use `show()` to draw your data. The entrance and exit of data can be done in one single invalidation or animated through several invalidations. Animation stuff is discussed in [Animation][3] page.
+Once you have the data and its customization in place you can use `show()` to draw your data. The entrance and exit of data can be done in one single invalidation or animated through several invalidations. Animation stuff is discussed in [Animation][3] page.
 
 * **Show** - Show all datasets or only a specific one.
 
