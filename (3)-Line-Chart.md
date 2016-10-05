@@ -82,9 +82,9 @@ Customization described here refers to [LineChartView][3] specific configuration
 	``dataset.setGradientFill(color[], float[])``
 
 
-[1]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/ChartView.java
-[2]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/ChartSet.java
-[3]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/view/LineChartView.java
-[4]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/LineSet.java
-[5]: https://github.com/diogobernardino/WilliamChart/blob/master/library/src/com/db/chart/model/Point.java
+[1]: https://github.com/diogobernardino/WilliamChart/blob/master/williamchart/src/main/java/com/db/chart/view/ChartView.java
+[2]: https://github.com/diogobernardino/WilliamChart/blob/master/williamchart/src/main/java/com/db/chart/model/ChartSet.java
+[3]: https://github.com/diogobernardino/WilliamChart/blob/master/williamchart/src/main/java/com/db/chart/view/LineChartView.java
+[4]: https://github.com/diogobernardino/WilliamChart/blob/master/williamchart/src/main/java/com/db/chart/model/LineSet.java
+[5]: https://github.com/diogobernardino/WilliamChart/blob/master/williamchart/src/main/java/com/db/chart/model/Point.java
 [6]: https://github.com/diogobernardino/WilliamChart/wiki/%282%29-Chart
