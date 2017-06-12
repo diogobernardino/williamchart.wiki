@@ -26,6 +26,10 @@ Once you have the data and its customization in place you can use `show()` to dr
 
 	``chart.notifyDataUpdate()``
 
+* **Reset** - Resetting the chart entirely is also possible using the method below, in case the number of data points has changed or if other configuration elements should be reset.
+
+	``chart.reset()``
+
 
 ## Customization
 Customization described here applies to all charts extending [`ChartView`][1] class.
