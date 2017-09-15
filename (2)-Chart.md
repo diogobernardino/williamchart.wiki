@@ -112,7 +112,7 @@ It gives you visibility over which dataset and entry was clicked, as well as inf
 ```java
 chart.setOnEntryClickListener(new OnEntryClickListener(){
 	@Override
-		public void onClick(int setIndex, int entryIndex, Rect entryRect) {
+		public void onClick(int setIndex, int entryIndex, Rect rect) {
 			//Do things
 		}
 	});
