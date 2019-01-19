@@ -16,7 +16,7 @@ Then, to use the library in your project add the following to your `build.gradle
 
 ``` groovy
 dependencies {
-    compile 'com.db.williamchart:library:2.1'
+    implementation 'com.db.williamchart:library:2.1'
 }
 ```
 ### Gradle import from Maven Central
@@ -26,6 +26,6 @@ If you are a user of the library not a developer then you have the other option 
 build.gradle (app)
 ``` groovy
 dependencies {
-    compile 'com.diogobernardino:williamchart:2.5.0'
+    implementation 'com.diogobernardino:williamchart:2.5.0'
 }
 ```
